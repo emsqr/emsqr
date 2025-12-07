@@ -1,16 +1,13 @@
-## Hi there 👋
+# Python Developer | Problem Solver | Fast Learner
 
-<!--
-**emsqr/emsqr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a **Python Developer** with **3+ years of experience** building scalable, maintainable, and high-performance applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 What I’m Good At
+- Solving complex and ambiguous problems
+- Writing clean, scalable, and efficient code
+- Delivering tasks before deadlines
+- Building and maintaining robust backend systems
+
+---
